@@ -19,7 +19,7 @@ This lab is a small corporate network utilizing Active Directory on a Windows Se
 
 <p align="center">
 <img src="https://i.imgur.com/itK0li9.png" height="100%" width="100%" alt="Active Directory Home Lab"/>
-Here I am creating the Directory Controller VM. I allocate 4GB of RAM and four CPU cores as this is more than enough for the lab. I also ensure EFI, TPM 2.0, and Secure Boot are all enabled. The client PC will share these settings.  <br/>
+Here, I create the Directory Controller VM. I allocate 4GB of RAM and four CPU cores as this is more than enough for the lab. I also ensure EFI, TPM 2.0, and Secure Boot are all enabled. The client PC will share these settings.  <br/>
 <br />
 <br />
 <img src="https://i.imgur.com/9rsQ8AZ.png" height="100%" width="100%" alt="Active Directory Home Lab"/>
