@@ -19,7 +19,7 @@ This lab is a small corporate network utilizing Active Directory on a Windows Se
 
 <p align="center">
 <img src="https://i.imgur.com/itK0li9.png" height="100%" width="100%" alt="Active Directory Home Lab"/>
-Here I am creating the for the Directory Controller VM. I allocate 4GB of RAM and four CPU cores as this is more than enough for the lab. I also ensure EFI, TPM 2.0, and Secure Boot are all enabled. The client PC will share these settings.  <br/>
+Here I am creating the Directory Controller VM. I allocate 4GB of RAM and four CPU cores as this is more than enough for the lab. I also ensure EFI, TPM 2.0, and Secure Boot are all enabled. The client PC will share these settings.  <br/>
 <br />
 <br />
 <img src="https://i.imgur.com/9rsQ8AZ.png" height="100%" width="100%" alt="Active Directory Home Lab"/>
@@ -31,7 +31,7 @@ After installing Windows Server and creating the built-in administrator account,
 <br />
 <br />
 <img src="https://i.imgur.com/gqx5tCs.png" height="100%" width="100%" alt="Active Directory Home Lab"/>
-As this network only needs 50 host addresses, I elect to use a /26 netmask for the internal network as this allows 62 host addresses. I assigned the first available address within the 192.168.0.0/26 range. I also used the loopback address for the DNS server because the DC will be the DNS server for the internal network. 
+As this network only needs 50 host addresses, I chose to use a /26 netmask for the internal network. This allows 62 usable host addresses. I assigned the first available address within the 192.168.0.0/26 range. I also used the loopback address for the DNS server because the DC will be the DNS server for the internal network. 
 <br />
 <br />
 <img src="https://i.imgur.com/2kNXKLU.png" height="100%" width="100%" alt="Active Directory Home Lab"/>
